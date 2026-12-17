@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Flappy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <canvas id="game" aria-label="Space Flappy game"></canvas>
+
+    <section id="main-menu" class="screen">
+      <div class="eyebrow">A COSMIC ARCADE GAME</div>
+      <h1>SPACE <span>FLAPPY</span></h1>
+      <p class="subtitle">Fly through the asteroid gates.</p>
+      <div class="wallet">✦ <span id="menu-coins">0</span> coins</div>
+      <button id="play-btn" class="primary">LAUNCH GAME</button>
+      <button id="shop-btn" class="secondary">SKIN HANGAR</button>
+      <p class="hint">SPACE / CLICK / TAP to fly</p>
+    </section>
+
+    <section id="shop-screen" class="screen hidden">
+      <div class="eyebrow">CUSTOMISE YOUR FLIGHT</div>
+      <h1>SKIN <span>HANGAR</span></h1>
+      <div class="wallet">✦ <span id="shop-coins">0</span> coins</div>
+      <div id="skin-list" class="skin-grid"></div>
+      <button id="back-btn" class="secondary">BACK TO MENU</button>
+    </section>
+
+    <section id="game-hud" class="hud hidden">
+      <div class="hud-pill">GATE <b id="score">0</b></div>
+      <div class="hud-pill">✦ <b id="run-coins">0</b></div>
+      <button id="pause-btn" class="pause">Ⅱ</button>
+    </section>
+
+    <section id="pause-screen" class="screen hidden">
+      <div class="eyebrow">FLIGHT PAUSED</div><h1>PAUSED</h1>
+      <button id="resume-btn" class="primary">RESUME</button>
+      <button id="quit-btn" class="secondary">QUIT TO MENU</button>
+    </section>
+
+    <section id="result-screen" class="screen hidden">
+      <div class="eyebrow">FLIGHT REPORT</div>
+      <h1>RUN <span>COMPLETE</span></h1>
+      <div class="result-card">
+        <div class="result-row"><span>Distance travelled</span><b id="distance-result">0 m</b></div>
+        <div class="result-row"><span>Gates passed</span><b id="gates-result">0</b></div>
+        <div class="result-row"><span>Crystals collected</span><b id="crystals-result">0</b></div>
+        <div class="result-row"><span>Coins earned this run</span><b id="earned-result">0</b></div>
+        <div class="result-row total"><span>Coin bag total</span><b>✦ <span id="total-result">0</span></b></div>
+      </div>
+      <p id="crystal-note" class="hint"></p>
+      <button id="again-btn" class="primary">FLY AGAIN</button>
+      <button id="result-menu-btn" class="secondary">MAIN MENU</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
